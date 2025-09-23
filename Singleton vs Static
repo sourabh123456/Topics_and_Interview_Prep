@@ -1,0 +1,26 @@
+🧩 Singleton vs Static: Key Differences
+Feature	Singleton Class	Static Class
+Instance	Only one instance is created and shared	No instance; members are accessed directly
+Object-Oriented	Yes – supports inheritance, polymorphism	No – cannot inherit or be inherited
+State Management	Can maintain state across method calls	Can maintain state via static fields
+Lazy Initialization	Yes – can be initialized when needed	No – initialized when the class is loaded
+Dependency Injection	Supported	Not supported
+Memory Management	Instance can be garbage collected	Static members live for the lifetime of the app
+Thread Safety	Needs to be handled manually	Static members may need synchronization
+Use Case	When you need a single shared object with behavior	When you need utility methods or constants
+🛠️ When to Use What
+Use Singleton when:
+
+You need a single shared instance with state (e.g., configuration manager, logging service).
+
+You want to control instantiation and lifecycle.
+
+You need to implement interfaces or use polymorphism.
+
+Use Static when:
+
+You need utility/helper methods (e.g., Math, StringUtils).
+
+You don’t need to maintain state or object identity.
+
+You want fast access without instantiation.
